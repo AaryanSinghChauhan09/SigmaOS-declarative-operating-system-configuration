@@ -192,6 +192,12 @@ impl DeclarativeStateGraph {
     }
 }
 
+impl Default for DeclarativeStateGraph {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 #[derive(Debug, PartialEq, Eq)]
 pub enum StateError {
     InvalidNodeId,
@@ -250,6 +256,12 @@ impl SystemConfiguration {
     }
 }
 
+impl Default for SystemConfiguration {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 /// Global system configuration — protected by a mutex to prevent data races
 /// on SMP kernels.  All access goes through `init_system_config()`,
 /// `get_system_config()`, and `get_system_config_mut()`.
@@ -260,8 +272,7 @@ static GLOBAL_CONFIG: std::sync::OnceLock<std::sync::Mutex<SystemConfiguration>>
 /// before any call to `get_system_config()`.
 pub fn init_system_config() -> Result<(), StateError> {
     let _ = GLOBAL_CONFIG.set(std::sync::Mutex::new(SystemConfiguration::new()));
-    get_system_config()
-        .init_default()
+    get_system_config().init_default()
 }
 
 /// Get a guard to the global system configuration.
@@ -290,7 +301,7 @@ mod tests {
 
     #[test]
     fn test_state_graph_creation() {
-        let mut graph = DeclarativeStateGraph::new();
+        let graph = DeclarativeStateGraph::new();
         assert_eq!(graph.node_count(), 0);
     }
 
