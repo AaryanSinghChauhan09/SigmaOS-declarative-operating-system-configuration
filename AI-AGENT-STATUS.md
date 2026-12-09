@@ -17,7 +17,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-declarative-operating-system-configuration.git
-- **Unpushed commits:** 5
+- **Unpushed commits:** 6
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** component
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## AI agent rules for future development
 
-Inspired by: Inspired by configuration-management converge 
+Inspired by: NixOS
 - Study the named open-source counterpart(s) for interface,
   edge-case, and packaging conventions; adopt what fits SigmaOS
   identity and record deliberate divergences in the wiki.
