@@ -1,6 +1,6 @@
 ---
 name: sigmaos-declarative-operating-system-configuration-maintenance
-description: Maintain SigmaOS-declarative-operating-system-configuration (system): Declarative Operating System Configuration
+description: "Maintain SigmaOS-declarative-operating-system-configuration (system): Declarative Operating System Configuration"
 ---
 
 # SigmaOS-declarative-operating-system-configuration Maintenance & Parity Skill
