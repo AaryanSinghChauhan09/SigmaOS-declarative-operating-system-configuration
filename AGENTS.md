@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-abs
+# AGENTS.md — SigmaOS-declarative-operating-system-configuration
 
 ## Build & Test
 
