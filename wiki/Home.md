@@ -4,7 +4,7 @@ Declarative Operating System Configuration
 
 ## Overview
 
-`SigmaOS-declarative-operating-system-configuration` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-declarative-operating-system-configuration` — Declarative Operating System Configuration. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
