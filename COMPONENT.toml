@@ -7,7 +7,7 @@ description = "Declarative Operating System Configuration"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-declarative-operating-system-configuration"]
 depends_on = []
 
 [maturity]
