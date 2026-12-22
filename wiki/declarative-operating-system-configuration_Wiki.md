@@ -4,7 +4,7 @@ Declarative Operating System Configuration
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-declarative-operating-system-configuration`
 - **Maturity:** Implemented
 - **Language:** rust
 
