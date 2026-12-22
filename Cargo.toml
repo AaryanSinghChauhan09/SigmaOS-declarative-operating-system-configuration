@@ -3,7 +3,7 @@ name = "SigmaOS-declarative-operating-system-configuration"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS declarative-operating-system-configuration component - declarative_config"
+description = "Declarative Operating System Configuration"
 
 [lib]
 name = "declarative_operating_system_configuration"
