@@ -3,7 +3,7 @@ name = "SigmaOS-declarative-operating-system-configuration"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Declarative Operating System Configuration"
+description = "Desired-state engine."
 upstream = []
 
 [contract]

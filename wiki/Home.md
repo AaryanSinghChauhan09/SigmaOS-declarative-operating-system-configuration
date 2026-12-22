@@ -1,10 +1,10 @@
 # SigmaOS-declarative-operating-system-configuration
 
-Declarative Operating System Configuration
+Desired-state engine.
 
 ## Overview
 
-`SigmaOS-declarative-operating-system-configuration` — Declarative Operating System Configuration. It follows the fleet-wide
+`SigmaOS-declarative-operating-system-configuration` — Desired-state engine.. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

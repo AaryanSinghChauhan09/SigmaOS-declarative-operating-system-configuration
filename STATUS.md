@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Declarative Operating System Configuration
+- **Description:** Desired-state engine.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-declarative-operating-system-configuration` · Version `0.1.0` · Kind `declarative_config` · Category `Declarative Config`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

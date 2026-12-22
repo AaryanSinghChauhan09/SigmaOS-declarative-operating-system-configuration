@@ -1,6 +1,6 @@
 # SigmaOS-declarative-operating-system-configuration
 
-- **Description:** Declarative Operating System Configuration
+- **Description:** Desired-state engine.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~676 non-empty LOC
 - **Tests:** `tests/` present

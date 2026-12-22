@@ -1,6 +1,6 @@
 # SigmaOS-declarative-operating-system-configuration Component Wiki
 
-Declarative Operating System Configuration
+Desired-state engine.
 
 ## Component contract
 

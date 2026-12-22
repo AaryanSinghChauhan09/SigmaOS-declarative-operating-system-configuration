@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-declarative-operating-system-configuration
-- **Description:** Declarative Operating System Configuration
+- **Description:** Desired-state engine.
 - **Implementation:** Rust — 3 source file(s), ~694 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
